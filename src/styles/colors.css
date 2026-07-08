@@ -1,0 +1,19 @@
+/*
+  Palette direction: warm neutral base with a muted forest green accent.
+  This keeps the interface calm, professional, and readable while avoiding
+  the bright blue/purple/pink/neon range that the product must not use.
+*/
+:root {
+  --color-background: #f3efe8;
+  --color-surface: #f8f5ef;
+  --color-surface-elevated: #ffffff;
+  --color-border: #ddd4c7;
+  --color-text-primary: #171614;
+  --color-text-secondary: #4f4740;
+  --color-text-muted: #6b6056;
+  --color-accent: #1f5b45;
+  --color-accent-hover: #184736;
+  --color-success: #2f6b50;
+  --color-warning: #9b671d;
+  --color-danger: #9a3d32;
+}

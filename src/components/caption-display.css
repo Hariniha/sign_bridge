@@ -1,0 +1,25 @@
+.caption-display {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-elevated);
+  box-shadow: var(--shadow-sm);
+}
+
+.caption-display__final {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+}
+
+.caption-display__interim {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  line-height: 1.18;
+}
